@@ -1,6 +1,6 @@
 # SalesPulse 360° — Sales & Operations Intelligence Dashboard
 
-![SalesPulse 360° Dashboard Preview](assets/SALESPULSE_360_PAGE_1.png)
+![SalesPulse 360° Dashboard Preview Page 1](assets/SALESPULSE_360_PAGE_1.png)
 
 ## Overview
 **SalesPulse 360°** is a 2-page interactive **Microsoft Power BI** dashboard (`.pbix`, PBIR report format, `1920×1080` canvas) designed to track e-commerce sales performance, marketing channel attribution, regional revenue, and operational profitability across India.
@@ -18,6 +18,8 @@
 - **Top 5 States by Sales (Column Chart)**: *Maharashtra* (11.97L), *Tamil Nadu* (10.59L), *Gujarat* (10.45L), *Telangana* (10.19L), and *Karnataka* (9.35L).
 - **Dynamic Sales Trend**: Interactive line chart with **DAY / MONTH** bookmark toggle and top-performing product callout (*Phone Stand*).
 - **Interactive Slicers & Controls**: Filter by *Month* (`JAN`–`DEC`), *Years*, and *Region* (`Central`, `East`, `North`, `South`, `West`), plus a one-click **RESET** bookmark button.
+
+![SalesPulse 360° Dashboard Preview Page 2](assets/SALESPULSE_360_PAGE_2.png)
 
 ### Page 2: Operations & Profitability Intelligence (`📈`)
 - **Operational KPIs with MoM Comparison**:
